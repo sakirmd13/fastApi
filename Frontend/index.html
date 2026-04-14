@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Full Stack App</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<div class="navbar">
+    <a href="#" onclick="show('login')">Login</a>
+    <a href="#" onclick="show('dashboard')">Dashboard</a>
+    <a href="#" onclick="show('profile')">Profile</a>
+</div>
+
+<!-- Login / Signup -->
+<div id="login" class="section active">
+    <div class="form-box">
+        <h2 id="formTitle">Login</h2>
+
+        <input type="text" id="username" placeholder="Username">
+        <input type="text" id="phone" placeholder="Phone" style="display:none;">
+        <input type="email" id="email" placeholder="Email" style="display:none;">
+        <input type="password" id="confirm" placeholder="Confirm Password" style="display:none;">
+        <input type="password" id="password" placeholder="Password">
+
+        <button onclick="submitForm()" id="btn">Login</button>
+
+        <p id="toggle">
+            Don't have account?
+            <a href="#" onclick="toggleForm()">Signup</a>
+        </p>
+    </div>
+</div>
+
+<!-- Dashboard -->
+<div id="dashboard" class="section">
+    <h2>Total Users: <span id="totalUsers"></span></h2>
+    <ul id="userList"></ul>
+</div>
+
+<!-- Profile -->
+<div id="profile" class="section">
+    <div class="profile">
+
+        <img id="profileImg" src="https://via.placeholder.com/100" width="100"><br><br>
+        <input type="file" onchange="uploadImage(event)">
+
+        <h2 id="pname"></h2>
+        <input type="text" id="editEmail" placeholder="Edit Email">
+
+        <p id="pemail"></p>
+        <p id="pphone"></p>
+
+        <button onclick="updateProfile()">Update Profile</button>
+
+        <hr>
+
+        <input type="password" id="newPass" placeholder="New Password">
+        <button onclick="changePassword()">Change Password</button>
+
+    </div>
+</div>
+
+<script src="./main.js">
+
+
+
+</script>
+
+</body>
+</html>
